@@ -10,7 +10,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 header.top{background:var(--ink);color:#fff}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
 .brand{font:800 clamp(26px,4vw,38px)/1 var(--ui);letter-spacing:-.02em}
-.brand{display:flex;align-items:center;gap:14px}.brand img{height:70px;width:auto;border-radius:8px;display:block}.brand small{font:500 13px var(--ui);opacity:.75;letter-spacing:0}@media(max-width:560px){.brand small{display:none}}
+.brand{display:flex;align-items:center;gap:14px}.brand img{height:78px;width:auto;border-radius:8px;display:block}.brand small{font:500 13px var(--ui);opacity:.75;letter-spacing:0}@media(max-width:560px){.brand small{display:none}}
 .date{font:500 13px var(--ui);opacity:.75}
 form.s{display:flex}
 form.s input{font:500 15px var(--ui);padding:9px 12px;border:0;border-radius:6px 0 0 6px;width:190px;max-width:42vw}
